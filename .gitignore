@@ -1,0 +1,17 @@
+# Ambienti virtuali & cache Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Checkpoint binari grandi, dataset shard, esportazioni GGUF e tool compilati
+ckpts/
+data_shards/
+exports/
+tools/
+
+# File temporanei / OS
+.DS_Store
+*.log
+*.tmp

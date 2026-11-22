@@ -1,0 +1,56 @@
+[
+  {
+    "model_path": "./ckpts/nano_100m_sft",
+    "params": 85247424,
+    "vocab_size": 32768,
+    "gsm8k": {
+      "acc": 9.2,
+      "correct": 23,
+      "total": 250,
+      "boxed_pct": 54.0
+    },
+    "math500": {
+      "acc": 12.5,
+      "correct": 25,
+      "total": 200,
+      "boxed_pct": 43.0
+    },
+    "reasoning_gym": {
+      "avg": 65.4,
+      "per_task": {
+        "propositional_logic": 89.0,
+        "syllogism": 80.0,
+        "zebra_puzzles": 32.0,
+        "knights_knaves": 60.6
+      }
+    },
+    "rtx3060ti_bf16_b1_tok_s": 94.4
+  },
+  {
+    "model_path": "./ckpts/nano_100m_grpo",
+    "params": 85247424,
+    "vocab_size": 32768,
+    "gsm8k": {
+      "acc": 12.4,
+      "correct": 31,
+      "total": 250,
+      "boxed_pct": 99.2
+    },
+    "math500": {
+      "acc": 6.0,
+      "correct": 12,
+      "total": 200,
+      "boxed_pct": 91.0
+    },
+    "reasoning_gym": {
+      "avg": 63.07,
+      "per_task": {
+        "propositional_logic": 90.5,
+        "syllogism": 78.38,
+        "zebra_puzzles": 28.0,
+        "knights_knaves": 55.4
+      }
+    },
+    "rtx3060ti_bf16_b1_tok_s": 97.5
+  }
+]

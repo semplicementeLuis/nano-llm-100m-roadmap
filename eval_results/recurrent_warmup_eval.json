@@ -1,0 +1,122 @@
+[
+  {
+    "ckpt": "./ckpts/recurrent_85m_warmup",
+    "mode": "K1",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 11.2,
+      "correct": 28,
+      "total": 250,
+      "boxed_pct": 55.6
+    },
+    "gsm8k_mean_k": 1.0,
+    "math500": {
+      "acc": 10.0,
+      "correct": 20,
+      "total": 200,
+      "boxed_pct": 43.5
+    },
+    "math500_mean_k": 1.0,
+    "reasoning_gym": {
+      "avg": 67.4,
+      "per_task": {
+        "propositional_logic": 92.4,
+        "syllogism": 80.0,
+        "zebra_puzzles": 32.0,
+        "knights_knaves": 65.2
+      },
+      "mean_k": 1.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 95.0
+  },
+  {
+    "ckpt": "./ckpts/recurrent_85m_warmup",
+    "mode": "K2",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 11.2,
+      "correct": 28,
+      "total": 250,
+      "boxed_pct": 51.6
+    },
+    "gsm8k_mean_k": 2.0,
+    "math500": {
+      "acc": 9.5,
+      "correct": 19,
+      "total": 200,
+      "boxed_pct": 44.0
+    },
+    "math500_mean_k": 2.0,
+    "reasoning_gym": {
+      "avg": 67.4,
+      "per_task": {
+        "propositional_logic": 92.4,
+        "syllogism": 80.0,
+        "zebra_puzzles": 32.0,
+        "knights_knaves": 65.2
+      },
+      "mean_k": 2.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 58.7
+  },
+  {
+    "ckpt": "./ckpts/recurrent_85m_warmup",
+    "mode": "K4",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 9.2,
+      "correct": 23,
+      "total": 250,
+      "boxed_pct": 52.8
+    },
+    "gsm8k_mean_k": 4.0,
+    "math500": {
+      "acc": 10.5,
+      "correct": 21,
+      "total": 200,
+      "boxed_pct": 43.5
+    },
+    "math500_mean_k": 4.0,
+    "reasoning_gym": {
+      "avg": 67.22,
+      "per_task": {
+        "propositional_logic": 92.4,
+        "syllogism": 80.0,
+        "zebra_puzzles": 32.0,
+        "knights_knaves": 64.5
+      },
+      "mean_k": 4.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 32.9
+  },
+  {
+    "ckpt": "./ckpts/recurrent_85m_warmup",
+    "mode": "K8",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 8.4,
+      "correct": 21,
+      "total": 250,
+      "boxed_pct": 54.0
+    },
+    "gsm8k_mean_k": 8.0,
+    "math500": {
+      "acc": 11.0,
+      "correct": 22,
+      "total": 200,
+      "boxed_pct": 46.0
+    },
+    "math500_mean_k": 8.0,
+    "reasoning_gym": {
+      "avg": 67.22,
+      "per_task": {
+        "propositional_logic": 92.4,
+        "syllogism": 80.0,
+        "zebra_puzzles": 32.0,
+        "knights_knaves": 64.5
+      },
+      "mean_k": 8.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 18.5
+  }
+]

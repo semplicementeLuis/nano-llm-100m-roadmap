@@ -1,0 +1,152 @@
+[
+  {
+    "ckpt": "./ckpts/recurrent_85m_cycle2_adaptive",
+    "mode": "K1",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 13.2,
+      "correct": 33,
+      "total": 250,
+      "boxed_pct": 88.4
+    },
+    "gsm8k_mean_k": 1.0,
+    "math500": {
+      "acc": 13.0,
+      "correct": 26,
+      "total": 200,
+      "boxed_pct": 70.5
+    },
+    "math500_mean_k": 1.0,
+    "reasoning_gym": {
+      "avg": 68.87,
+      "per_task": {
+        "propositional_logic": 90.9,
+        "syllogism": 80.0,
+        "zebra_puzzles": 38.0,
+        "knights_knaves": 66.6
+      },
+      "mean_k": 1.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 94.7
+  },
+  {
+    "ckpt": "./ckpts/recurrent_85m_cycle2_adaptive",
+    "mode": "K2",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 12.8,
+      "correct": 32,
+      "total": 250,
+      "boxed_pct": 80.8
+    },
+    "gsm8k_mean_k": 2.0,
+    "math500": {
+      "acc": 12.0,
+      "correct": 24,
+      "total": 200,
+      "boxed_pct": 68.5
+    },
+    "math500_mean_k": 2.0,
+    "reasoning_gym": {
+      "avg": 70.25,
+      "per_task": {
+        "propositional_logic": 90.5,
+        "syllogism": 80.0,
+        "zebra_puzzles": 40.0,
+        "knights_knaves": 70.5
+      },
+      "mean_k": 2.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 60.5
+  },
+  {
+    "ckpt": "./ckpts/recurrent_85m_cycle2_adaptive",
+    "mode": "K4",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 16.4,
+      "correct": 41,
+      "total": 250,
+      "boxed_pct": 72.8
+    },
+    "gsm8k_mean_k": 4.0,
+    "math500": {
+      "acc": 11.0,
+      "correct": 22,
+      "total": 200,
+      "boxed_pct": 61.5
+    },
+    "math500_mean_k": 4.0,
+    "reasoning_gym": {
+      "avg": 68.57,
+      "per_task": {
+        "propositional_logic": 90.5,
+        "syllogism": 80.0,
+        "zebra_puzzles": 36.0,
+        "knights_knaves": 67.8
+      },
+      "mean_k": 4.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 36.1
+  },
+  {
+    "ckpt": "./ckpts/recurrent_85m_cycle2_adaptive",
+    "mode": "K8",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 12.4,
+      "correct": 31,
+      "total": 250,
+      "boxed_pct": 74.0
+    },
+    "gsm8k_mean_k": 8.0,
+    "math500": {
+      "acc": 8.5,
+      "correct": 17,
+      "total": 200,
+      "boxed_pct": 60.5
+    },
+    "math500_mean_k": 8.0,
+    "reasoning_gym": {
+      "avg": 66.72,
+      "per_task": {
+        "propositional_logic": 90.5,
+        "syllogism": 80.0,
+        "zebra_puzzles": 28.0,
+        "knights_knaves": 68.4
+      },
+      "mean_k": 8.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 19.5
+  },
+  {
+    "ckpt": "./ckpts/recurrent_85m_cycle2_adaptive",
+    "mode": "adaptive",
+    "params": 85482113,
+    "gsm8k": {
+      "acc": 12.8,
+      "correct": 32,
+      "total": 250,
+      "boxed_pct": 87.2
+    },
+    "gsm8k_mean_k": 1.0,
+    "math500": {
+      "acc": 10.0,
+      "correct": 20,
+      "total": 200,
+      "boxed_pct": 67.0
+    },
+    "math500_mean_k": 1.0,
+    "reasoning_gym": {
+      "avg": 69.6,
+      "per_task": {
+        "propositional_logic": 92.4,
+        "syllogism": 80.0,
+        "zebra_puzzles": 38.0,
+        "knights_knaves": 68.0
+      },
+      "mean_k": 1.0
+    },
+    "rtx3060ti_bf16_b1_tok_s": 95.4
+  }
+]
